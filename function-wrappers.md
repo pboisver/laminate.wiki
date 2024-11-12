@@ -1,3 +1,5 @@
+In the following code the `deprecated` function accepts the optional `message` argument, configures the `decorator` function, and then returns the `decorator` function.
+
 ```python
 import functools
 
